@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bookstore</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <h1>Book Management</h1>
+
+    <!-- TODO 11: Set action + method to POST /books/add -->
+
+    <form action="/books/add" method="post">
+
+      <!-- TODO 12: input name must be "bookName" -->
+      <input type="text" name="bookName" placeholder="Book name" required />
+      <button type="submit">Add</button>
+    </form>
+
+    <form action="/books/search" method="get">
+
+      <!-- TODO 12: input name must be "bookName" -->
+      <input type="text" name="bookName" placeholder="Search books..." required />
+      <button type="submit">Search</button>
+    </form>
+
+    <!--challenge search -->
+
+    <h2>Book List</h2>
+    <a href="/books">View all books</a>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
